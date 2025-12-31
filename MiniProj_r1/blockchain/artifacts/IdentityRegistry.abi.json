@@ -1,0 +1,95 @@
+[
+  {
+    "inputs": [
+      { "internalType": "bytes32", "name": "biometricHash", "type": "bytes32" },
+      { "internalType": "string", "name": "userId", "type": "string" }
+    ],
+    "name": "registerIdentity",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      { "internalType": "bytes32", "name": "biometricHash", "type": "bytes32" },
+      { "internalType": "string", "name": "platform", "type": "string" },
+      { "internalType": "string", "name": "accountHandle", "type": "string" }
+    ],
+    "name": "bindAccount",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      { "internalType": "bytes32", "name": "biometricHash", "type": "bytes32" },
+      { "internalType": "string", "name": "accountHandle", "type": "string" }
+    ],
+    "name": "verifyAccount",
+    "outputs": [{ "internalType": "bool", "name": "", "type": "bool" }],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [{ "internalType": "bytes32", "name": "", "type": "bytes32" }],
+    "name": "identities",
+    "outputs": [
+      { "internalType": "bytes32", "name": "biometricHash", "type": "bytes32" },
+      { "internalType": "string", "name": "userId", "type": "string" },
+      { "internalType": "address", "name": "owner", "type": "address" }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "biometricHash",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "string",
+        "name": "userId",
+        "type": "string"
+      },
+      {
+        "indexed": false,
+        "internalType": "address",
+        "name": "owner",
+        "type": "address"
+      }
+    ],
+    "name": "IdentityRegistered",
+    "type": "event"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "biometricHash",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "string",
+        "name": "platform",
+        "type": "string"
+      },
+      {
+        "indexed": false,
+        "internalType": "string",
+        "name": "accountHandle",
+        "type": "string"
+      }
+    ],
+    "name": "AccountBound",
+    "type": "event"
+  }
+]
+
